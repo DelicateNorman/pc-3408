@@ -1,0 +1,3 @@
+Six ladder sizes, phase, leakage, moving target and top terms verified
+Factorial identities checked 24
+Missing phase cross term, boundary force, moving term and wrong loss rejected

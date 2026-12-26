@@ -1,0 +1,5 @@
+Exact coefficient norm and exponential majorant checks 400
+Vacuum projector feedback 0.0625 amplitude 0.1231194877609409874
+Vacuum projector feedback 0.2 amplitude 0.3531095059311761735
+Vacuum projector feedback 0.25 amplitude 0.4193648240191324309
+Coherent tail and factor-of-two checks passed
